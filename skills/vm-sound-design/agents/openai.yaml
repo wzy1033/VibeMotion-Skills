@@ -1,0 +1,4 @@
+interface:
+  display_name: "VibeMotion · 声音设计"
+  short_description: "把人声清晰度、叙事重音与拟音统一起来，输出可复原的分轨。"
+  default_prompt: "请用 $vm-sound-design 按旁白重音做声音设计，核查同步、留白、分轨重组与片尾衔接。"

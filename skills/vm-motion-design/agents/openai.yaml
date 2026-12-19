@@ -1,0 +1,4 @@
+interface:
+  display_name: "VibeMotion · 镜头与动效"
+  short_description: "让每次运动解释关系或转移视线，核对取景、层级和转场。"
+  default_prompt: "请用 $vm-motion-design 审视这些镜头的注意力路径，给出动效、静止参照和转场试帧方案。"

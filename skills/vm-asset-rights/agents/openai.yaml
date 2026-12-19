@@ -1,0 +1,4 @@
+interface:
+  display_name: "VibeMotion · 素材搜索与授权"
+  short_description: "从镜头缺口出发主动搜寻可商用候选，记录证据、依赖与署名。"
+  default_prompt: "请用 $vm-asset-rights 为这个镜头主动找可商用素材，给出取舍、权利证据、可用范围和缺口。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "VibeMotion · 创意统筹"
+  short_description: "按频道确定本期创意与叙事问题，按需串联分镜、声音与交付。"
+  default_prompt: "请用 $vm-director 根据指定频道和本期文案、原片、配音设计并完成片头，交付前核对创意和成片，保留原稿原声。"

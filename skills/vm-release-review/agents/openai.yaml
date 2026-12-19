@@ -1,0 +1,4 @@
+interface:
+  display_name: "VibeMotion · 审片与交付"
+  short_description: "按观众和技术视角审片，检查变更范围、派生物与正文衔接。"
+  default_prompt: "请用 $vm-release-review 审看这组成片，按时间码列问题，分别报告技术、叙事及必要的外搜署名。"

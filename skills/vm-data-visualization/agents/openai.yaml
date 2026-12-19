@@ -1,0 +1,4 @@
+interface:
+  display_name: "VibeMotion · 信息可视化"
+  short_description: "沿用文案与现成数据，选择比较、变化和因果的图形及读图顺序。"
+  default_prompt: "请用 $vm-data-visualization 按原文案选择图形并安排读图节奏，保持原声不变。"

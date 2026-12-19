@@ -1,0 +1,4 @@
+interface:
+  display_name: "VibeMotion · 旁白与分镜"
+  short_description: "逐句对齐实声和字幕，确定画面任务、读图停顿与正文接点。"
+  default_prompt: "请用 $vm-storyboard 把配音与稿件逐句对齐，找出不完整的结尾和需要更多读图时间的镜头。"
